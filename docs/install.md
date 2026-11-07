@@ -68,7 +68,7 @@ allowed, and a body limit above 32 MB, the size of the largest copy or
 share.
 
 With traefik, next to the container on its network (changkun.de's own
-setup, traefik and all, is [changkun/web](https://github.com/changkun/web)):
+setup, traefik and all, is [changkun/infra](https://github.com/changkun/infra)):
 
 ```yaml
 http:
